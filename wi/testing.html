@@ -625,7 +625,7 @@ Document development, review and version history
 <section id="test_skeleton-helps-build-the-structure" class="level2">
 <h2 class="anchored" data-anchor-id="test_skeleton-helps-build-the-structure"><code>test_skeleton</code> helps build the structure</h2>
 <p>The <code>test_skeleton</code> function can be used to create the relevant folder structure for testing a new package, or adding a file for testing additional functions. In the code below, substitute <code>pkg</code> with the name of the package to be tested and add the names of the function(s) you want to test in the <code>funs</code> argument.</p>
-<div class="cell">
+<div class="cell" data-original.code="test_skeleton(&quot;pkg&quot;, funs = c(&quot;fun&quot;, &quot;fun2&quot;, &quot;etc&quot;))">
 <div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">test_skeleton</span>(<span class="st">"pkg"</span>, <span class="at">funs =</span> <span class="fu">c</span>(<span class="st">"fun"</span>, <span class="st">"fun2"</span>, <span class="st">"etc"</span>))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
 <p>This will create a set of files in your working directory:</p>
