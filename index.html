@@ -764,30 +764,30 @@ A set of documents that is prepared to plan and to provide evidence for the vali
 </ul>
 <p><a href="#tbl-docs" class="quarto-xref">Table&nbsp;1</a> summarizes the required documents and activities for <a href="#sec-r-base-install" class="quarto-xref">Section&nbsp;7.2</a> and <a href="#sec-r-package-val" class="quarto-xref">Section&nbsp;7.3</a>.</p>
 <div class="cell" data-tbl-caption="Summary of Required Documents &amp; Activities" data-original.code="[&quot;library(gt)&quot;,&quot;library(dplyr)&quot;,&quot;tibble::tribble(&quot;,&quot;  ~document, ~base, ~package,&quot;,&quot;  &quot;HLRA&quot;, &quot;required - SCTO recommendation&quot;, &quot;required&quot;,&quot;,&quot;  &quot;Vendor assessment&quot;, &quot;required - SCTO recommendation&quot;, &quot;not required&quot;,&quot;,&quot;  &quot;Validation plan + Test plan&quot;, &quot;required&quot;, &quot;not required&quot;,&quot;,&quot;  &quot;(User) requirements specification&quot;, &quot;required&quot;, &quot;not required&quot;,&quot;,&quot;  &quot;(Functional) risk assessment&quot;, &quot;required - SCTO recommendation&quot;, &quot;required&quot;,&quot;,&quot;  &quot;Software installation plan/ instruction&quot;, &quot;not required&quot;, &quot;not required&quot;,&quot;,&quot;  &quot;Test protocol (\&quot;User Acceptance Tests\&quot;) / Test script&quot;, &quot;required&quot;, &quot;required&quot;,&quot;,&quot;  &quot;Installation Verification document (TEST)&quot;, &quot;required&quot;, &quot;not required&quot;,&quot;,&quot;  &quot;Executed test protocols (\&quot;User Acceptance Tests\&quot;) / test scripts&quot;, &quot;required&quot;, &quot;required&quot;,&quot;,&quot;  &quot;Traceability Matrix&quot;, &quot;required&quot;, &quot;required&quot;,&quot;,&quot;  &quot;Validation &amp; Test Report&quot;, &quot;required&quot;, &quot;required&quot;,&quot;,&quot;  &quot;Software Installation Verification document (PROD)&quot;, &quot;required&quot;, &quot;not required&quot;&quot;,&quot;) |> &quot;,&quot;  mutate(across(c(base, package), ~ factor(.x, c(&quot;not required&quot;, &quot;required - SCTO recommendation&quot;, &quot;required&quot;)))) |> &quot;,&quot;  gt() |> &quot;,&quot;  cols_label(document = &quot;Document/activity&quot;, &quot;,&quot;             base = &quot;**R Base installation (local CTU process)**&quot;, &quot;,&quot;             package = &quot;**R add-on Package validation**&quot;) |> &quot;,&quot;  tab_spanner(&quot;,&quot;    label = &quot;Process&quot;,&quot;,&quot;    columns = c(base, package)&quot;,&quot;  ) |> &quot;,&quot;  data_color(&quot;,&quot;    columns = c(base, package),&quot;,&quot;    fn = scales::col_factor(&quot;,&quot;      domain = c(&quot;not required&quot;, &quot;required - SCTO recommendation&quot;, &quot;required&quot;),&quot;,&quot;      palette = c(&quot;#668271&quot;, &quot;#f3923e&quot;, &quot;#f39b95&quot;),&quot;,&quot;      ordered = TRUE&quot;,&quot;    )&quot;,&quot;  ) |> &quot;,&quot;  tab_style(&quot;,&quot;    locations = cells_column_labels(),&quot;,&quot;    style = cell_fill(color = &quot;#a1a0b4&quot;)&quot;,&quot;  ) |> &quot;,&quot;  tab_style(&quot;,&quot;    locations = cells_column_spanners(),&quot;,&quot;    style = cell_fill(color = &quot;#a1a0b4&quot;)&quot;,&quot;  ) |> &quot;,&quot;  # tab_style(&quot;,&quot;  #   locations = cells_column_labels(),&quot;,&quot;  #   style = cell_fill(color = &quot;#d0ced9&quot;)&quot;,&quot;  # )&quot;,&quot;  tab_options(table.font.size = px(9)) |> &quot;,&quot;  tab_caption(&quot;R Base Installation Validation and R add-on Package Validation: Summary of Required Documents &amp; Activities&quot;)&quot;]">
-<div id="tbl-docs" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-tbl-caption="Summary of Required Documents &amp; Activities" data-original.code="[&quot;library(gt)&quot;,&quot;library(dplyr)&quot;,&quot;tibble::tribble(&quot;,&quot;  ~document, ~base, ~package,&quot;,&quot;  &quot;HLRA&quot;, &quot;required - SCTO recommendation&quot;, &quot;required&quot;,&quot;,&quot;  &quot;Vendor assessment&quot;, &quot;required - SCTO recommendation&quot;, &quot;not required&quot;,&quot;,&quot;  &quot;Validation plan + Test plan&quot;, &quot;required&quot;, &quot;not required&quot;,&quot;,&quot;  &quot;(User) requirements specification&quot;, &quot;required&quot;, &quot;not required&quot;,&quot;,&quot;  &quot;(Functional) risk assessment&quot;, &quot;required - SCTO recommendation&quot;, &quot;required&quot;,&quot;,&quot;  &quot;Software installation plan/ instruction&quot;, &quot;not required&quot;, &quot;not required&quot;,&quot;,&quot;  &quot;Test protocol (\&quot;User Acceptance Tests\&quot;) / Test script&quot;, &quot;required&quot;, &quot;required&quot;,&quot;,&quot;  &quot;Installation Verification document (TEST)&quot;, &quot;required&quot;, &quot;not required&quot;,&quot;,&quot;  &quot;Executed test protocols (\&quot;User Acceptance Tests\&quot;) / test scripts&quot;, &quot;required&quot;, &quot;required&quot;,&quot;,&quot;  &quot;Traceability Matrix&quot;, &quot;required&quot;, &quot;required&quot;,&quot;,&quot;  &quot;Validation &amp; Test Report&quot;, &quot;required&quot;, &quot;required&quot;,&quot;,&quot;  &quot;Software Installation Verification document (PROD)&quot;, &quot;required&quot;, &quot;not required&quot;&quot;,&quot;) |> &quot;,&quot;  mutate(across(c(base, package), ~ factor(.x, c(&quot;not required&quot;, &quot;required - SCTO recommendation&quot;, &quot;required&quot;)))) |> &quot;,&quot;  gt() |> &quot;,&quot;  cols_label(document = &quot;Document/activity&quot;, &quot;,&quot;             base = &quot;**R Base installation (local CTU process)**&quot;, &quot;,&quot;             package = &quot;**R add-on Package validation**&quot;) |> &quot;,&quot;  tab_spanner(&quot;,&quot;    label = &quot;Process&quot;,&quot;,&quot;    columns = c(base, package)&quot;,&quot;  ) |> &quot;,&quot;  data_color(&quot;,&quot;    columns = c(base, package),&quot;,&quot;    fn = scales::col_factor(&quot;,&quot;      domain = c(&quot;not required&quot;, &quot;required - SCTO recommendation&quot;, &quot;required&quot;),&quot;,&quot;      palette = c(&quot;#668271&quot;, &quot;#f3923e&quot;, &quot;#f39b95&quot;),&quot;,&quot;      ordered = TRUE&quot;,&quot;    )&quot;,&quot;  ) |> &quot;,&quot;  tab_style(&quot;,&quot;    locations = cells_column_labels(),&quot;,&quot;    style = cell_fill(color = &quot;#a1a0b4&quot;)&quot;,&quot;  ) |> &quot;,&quot;  tab_style(&quot;,&quot;    locations = cells_column_spanners(),&quot;,&quot;    style = cell_fill(color = &quot;#a1a0b4&quot;)&quot;,&quot;  ) |> &quot;,&quot;  # tab_style(&quot;,&quot;  #   locations = cells_column_labels(),&quot;,&quot;  #   style = cell_fill(color = &quot;#d0ced9&quot;)&quot;,&quot;  # )&quot;,&quot;  tab_options(table.font.size = px(9)) |> &quot;,&quot;  tab_caption(&quot;R Base Installation Validation and R add-on Package Validation: Summary of Required Documents &amp; Activities&quot;)&quot;]">
+<div id="tbl-docs" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-original.code="[&quot;library(gt)&quot;,&quot;library(dplyr)&quot;,&quot;tibble::tribble(&quot;,&quot;  ~document, ~base, ~package,&quot;,&quot;  &quot;HLRA&quot;, &quot;required - SCTO recommendation&quot;, &quot;required&quot;,&quot;,&quot;  &quot;Vendor assessment&quot;, &quot;required - SCTO recommendation&quot;, &quot;not required&quot;,&quot;,&quot;  &quot;Validation plan + Test plan&quot;, &quot;required&quot;, &quot;not required&quot;,&quot;,&quot;  &quot;(User) requirements specification&quot;, &quot;required&quot;, &quot;not required&quot;,&quot;,&quot;  &quot;(Functional) risk assessment&quot;, &quot;required - SCTO recommendation&quot;, &quot;required&quot;,&quot;,&quot;  &quot;Software installation plan/ instruction&quot;, &quot;not required&quot;, &quot;not required&quot;,&quot;,&quot;  &quot;Test protocol (\&quot;User Acceptance Tests\&quot;) / Test script&quot;, &quot;required&quot;, &quot;required&quot;,&quot;,&quot;  &quot;Installation Verification document (TEST)&quot;, &quot;required&quot;, &quot;not required&quot;,&quot;,&quot;  &quot;Executed test protocols (\&quot;User Acceptance Tests\&quot;) / test scripts&quot;, &quot;required&quot;, &quot;required&quot;,&quot;,&quot;  &quot;Traceability Matrix&quot;, &quot;required&quot;, &quot;required&quot;,&quot;,&quot;  &quot;Validation &amp; Test Report&quot;, &quot;required&quot;, &quot;required&quot;,&quot;,&quot;  &quot;Software Installation Verification document (PROD)&quot;, &quot;required&quot;, &quot;not required&quot;&quot;,&quot;) |> &quot;,&quot;  mutate(across(c(base, package), ~ factor(.x, c(&quot;not required&quot;, &quot;required - SCTO recommendation&quot;, &quot;required&quot;)))) |> &quot;,&quot;  gt() |> &quot;,&quot;  cols_label(document = &quot;Document/activity&quot;, &quot;,&quot;             base = &quot;**R Base installation (local CTU process)**&quot;, &quot;,&quot;             package = &quot;**R add-on Package validation**&quot;) |> &quot;,&quot;  tab_spanner(&quot;,&quot;    label = &quot;Process&quot;,&quot;,&quot;    columns = c(base, package)&quot;,&quot;  ) |> &quot;,&quot;  data_color(&quot;,&quot;    columns = c(base, package),&quot;,&quot;    fn = scales::col_factor(&quot;,&quot;      domain = c(&quot;not required&quot;, &quot;required - SCTO recommendation&quot;, &quot;required&quot;),&quot;,&quot;      palette = c(&quot;#668271&quot;, &quot;#f3923e&quot;, &quot;#f39b95&quot;),&quot;,&quot;      ordered = TRUE&quot;,&quot;    )&quot;,&quot;  ) |> &quot;,&quot;  tab_style(&quot;,&quot;    locations = cells_column_labels(),&quot;,&quot;    style = cell_fill(color = &quot;#a1a0b4&quot;)&quot;,&quot;  ) |> &quot;,&quot;  tab_style(&quot;,&quot;    locations = cells_column_spanners(),&quot;,&quot;    style = cell_fill(color = &quot;#a1a0b4&quot;)&quot;,&quot;  ) |> &quot;,&quot;  # tab_style(&quot;,&quot;  #   locations = cells_column_labels(),&quot;,&quot;  #   style = cell_fill(color = &quot;#d0ced9&quot;)&quot;,&quot;  # )&quot;,&quot;  tab_options(table.font.size = px(9)) |> &quot;,&quot;  tab_caption(&quot;R Base Installation Validation and R add-on Package Validation: Summary of Required Documents &amp; Activities&quot;)&quot;]" data-tbl-caption="Summary of Required Documents &amp; Activities">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-docs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Table&nbsp;1: R Base Installation Validation and R add-on Package Validation: Summary of Required Documents &amp; Activities
 </figcaption>
 <div aria-describedby="tbl-docs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
-<div id="essqyekpaj" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#essqyekpaj table {
+<div id="pikkinjegz" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#pikkinjegz table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#essqyekpaj thead, #essqyekpaj tbody, #essqyekpaj tfoot, #essqyekpaj tr, #essqyekpaj td, #essqyekpaj th {
+#pikkinjegz thead, #pikkinjegz tbody, #pikkinjegz tfoot, #pikkinjegz tr, #pikkinjegz td, #pikkinjegz th {
   border-style: none;
 }
 
-#essqyekpaj p {
+#pikkinjegz p {
   margin: 0;
   padding: 0;
 }
 
-#essqyekpaj .gt_table {
+#pikkinjegz .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -813,12 +813,12 @@ Table&nbsp;1: R Base Installation Validation and R add-on Package Validation: Su
   border-left-color: #D3D3D3;
 }
 
-#essqyekpaj .gt_caption {
+#pikkinjegz .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#essqyekpaj .gt_title {
+#pikkinjegz .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -830,7 +830,7 @@ Table&nbsp;1: R Base Installation Validation and R add-on Package Validation: Su
   border-bottom-width: 0;
 }
 
-#essqyekpaj .gt_subtitle {
+#pikkinjegz .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -842,7 +842,7 @@ Table&nbsp;1: R Base Installation Validation and R add-on Package Validation: Su
   border-top-width: 0;
 }
 
-#essqyekpaj .gt_heading {
+#pikkinjegz .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -854,13 +854,13 @@ Table&nbsp;1: R Base Installation Validation and R add-on Package Validation: Su
   border-right-color: #D3D3D3;
 }
 
-#essqyekpaj .gt_bottom_border {
+#pikkinjegz .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#essqyekpaj .gt_col_headings {
+#pikkinjegz .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -875,7 +875,7 @@ Table&nbsp;1: R Base Installation Validation and R add-on Package Validation: Su
   border-right-color: #D3D3D3;
 }
 
-#essqyekpaj .gt_col_heading {
+#pikkinjegz .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -895,7 +895,7 @@ Table&nbsp;1: R Base Installation Validation and R add-on Package Validation: Su
   overflow-x: hidden;
 }
 
-#essqyekpaj .gt_column_spanner_outer {
+#pikkinjegz .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -907,15 +907,15 @@ Table&nbsp;1: R Base Installation Validation and R add-on Package Validation: Su
   padding-right: 4px;
 }
 
-#essqyekpaj .gt_column_spanner_outer:first-child {
+#pikkinjegz .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#essqyekpaj .gt_column_spanner_outer:last-child {
+#pikkinjegz .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#essqyekpaj .gt_column_spanner {
+#pikkinjegz .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -927,11 +927,11 @@ Table&nbsp;1: R Base Installation Validation and R add-on Package Validation: Su
   width: 100%;
 }
 
-#essqyekpaj .gt_spanner_row {
+#pikkinjegz .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#essqyekpaj .gt_group_heading {
+#pikkinjegz .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -957,7 +957,7 @@ Table&nbsp;1: R Base Installation Validation and R add-on Package Validation: Su
   text-align: left;
 }
 
-#essqyekpaj .gt_empty_group_heading {
+#pikkinjegz .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -972,15 +972,15 @@ Table&nbsp;1: R Base Installation Validation and R add-on Package Validation: Su
   vertical-align: middle;
 }
 
-#essqyekpaj .gt_from_md > :first-child {
+#pikkinjegz .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#essqyekpaj .gt_from_md > :last-child {
+#pikkinjegz .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#essqyekpaj .gt_row {
+#pikkinjegz .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -999,7 +999,7 @@ Table&nbsp;1: R Base Installation Validation and R add-on Package Validation: Su
   overflow-x: hidden;
 }
 
-#essqyekpaj .gt_stub {
+#pikkinjegz .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1012,7 +1012,7 @@ Table&nbsp;1: R Base Installation Validation and R add-on Package Validation: Su
   padding-right: 5px;
 }
 
-#essqyekpaj .gt_stub_row_group {
+#pikkinjegz .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1026,15 +1026,15 @@ Table&nbsp;1: R Base Installation Validation and R add-on Package Validation: Su
   vertical-align: top;
 }
 
-#essqyekpaj .gt_row_group_first td {
+#pikkinjegz .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#essqyekpaj .gt_row_group_first th {
+#pikkinjegz .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#essqyekpaj .gt_summary_row {
+#pikkinjegz .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1044,16 +1044,16 @@ Table&nbsp;1: R Base Installation Validation and R add-on Package Validation: Su
   padding-right: 5px;
 }
 
-#essqyekpaj .gt_first_summary_row {
+#pikkinjegz .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#essqyekpaj .gt_first_summary_row.thick {
+#pikkinjegz .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#essqyekpaj .gt_last_summary_row {
+#pikkinjegz .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1063,7 +1063,7 @@ Table&nbsp;1: R Base Installation Validation and R add-on Package Validation: Su
   border-bottom-color: #D3D3D3;
 }
 
-#essqyekpaj .gt_grand_summary_row {
+#pikkinjegz .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1073,7 +1073,7 @@ Table&nbsp;1: R Base Installation Validation and R add-on Package Validation: Su
   padding-right: 5px;
 }
 
-#essqyekpaj .gt_first_grand_summary_row {
+#pikkinjegz .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1083,7 +1083,7 @@ Table&nbsp;1: R Base Installation Validation and R add-on Package Validation: Su
   border-top-color: #D3D3D3;
 }
 
-#essqyekpaj .gt_last_grand_summary_row_top {
+#pikkinjegz .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1093,11 +1093,11 @@ Table&nbsp;1: R Base Installation Validation and R add-on Package Validation: Su
   border-bottom-color: #D3D3D3;
 }
 
-#essqyekpaj .gt_striped {
+#pikkinjegz .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#essqyekpaj .gt_table_body {
+#pikkinjegz .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1106,7 +1106,7 @@ Table&nbsp;1: R Base Installation Validation and R add-on Package Validation: Su
   border-bottom-color: #D3D3D3;
 }
 
-#essqyekpaj .gt_footnotes {
+#pikkinjegz .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1120,7 +1120,7 @@ Table&nbsp;1: R Base Installation Validation and R add-on Package Validation: Su
   border-right-color: #D3D3D3;
 }
 
-#essqyekpaj .gt_footnote {
+#pikkinjegz .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -1129,7 +1129,7 @@ Table&nbsp;1: R Base Installation Validation and R add-on Package Validation: Su
   padding-right: 5px;
 }
 
-#essqyekpaj .gt_sourcenotes {
+#pikkinjegz .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1143,7 +1143,7 @@ Table&nbsp;1: R Base Installation Validation and R add-on Package Validation: Su
   border-right-color: #D3D3D3;
 }
 
-#essqyekpaj .gt_sourcenote {
+#pikkinjegz .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -1151,72 +1151,72 @@ Table&nbsp;1: R Base Installation Validation and R add-on Package Validation: Su
   padding-right: 5px;
 }
 
-#essqyekpaj .gt_left {
+#pikkinjegz .gt_left {
   text-align: left;
 }
 
-#essqyekpaj .gt_center {
+#pikkinjegz .gt_center {
   text-align: center;
 }
 
-#essqyekpaj .gt_right {
+#pikkinjegz .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#essqyekpaj .gt_font_normal {
+#pikkinjegz .gt_font_normal {
   font-weight: normal;
 }
 
-#essqyekpaj .gt_font_bold {
+#pikkinjegz .gt_font_bold {
   font-weight: bold;
 }
 
-#essqyekpaj .gt_font_italic {
+#pikkinjegz .gt_font_italic {
   font-style: italic;
 }
 
-#essqyekpaj .gt_super {
+#pikkinjegz .gt_super {
   font-size: 65%;
 }
 
-#essqyekpaj .gt_footnote_marks {
+#pikkinjegz .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#essqyekpaj .gt_asterisk {
+#pikkinjegz .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#essqyekpaj .gt_indent_1 {
+#pikkinjegz .gt_indent_1 {
   text-indent: 5px;
 }
 
-#essqyekpaj .gt_indent_2 {
+#pikkinjegz .gt_indent_2 {
   text-indent: 10px;
 }
 
-#essqyekpaj .gt_indent_3 {
+#pikkinjegz .gt_indent_3 {
   text-indent: 15px;
 }
 
-#essqyekpaj .gt_indent_4 {
+#pikkinjegz .gt_indent_4 {
   text-indent: 20px;
 }
 
-#essqyekpaj .gt_indent_5 {
+#pikkinjegz .gt_indent_5 {
   text-indent: 25px;
 }
 
-#essqyekpaj .katex-display {
+#pikkinjegz .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#essqyekpaj div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#pikkinjegz div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
